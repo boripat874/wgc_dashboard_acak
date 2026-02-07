@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Global Colors */
+    --global-bg-1: #000000;
+    --global-bg-2: #0077c8;
+    --global-bg-3: #2a2a2a;
+    --global-bg-4: #74d2e7;
+    --global-bg-5: #8db9ca;
+    --global-bg-6: #a51890;
+    --global-bg-7: #005670;
+    --global-bg-8: #00205b;
+    --global-bg-9: #c2c2c2;
+    --global-bg-10: #ffffff;
+
+    --global-text-1: #000000;
+    --global-text-2: #121212;
+    --global-text-3: #ffffff;
+
+    /* Header Colors */
+    --header-bg-1: #404040;
+    --header-bg-2: #c2c2c2;
+  }
+}
+
+@layer utilities {
+  /* Global */
+  .bg-global-1 {
+    background-color: var(--global-bg-1);
+  }
+  .bg-global-2 {
+    background-color: var(--global-bg-2);
+  }
+  .bg-global-3 {
+    background-color: var(--global-bg-3);
+  }
+  .bg-global-4 {
+    background-color: var(--global-bg-4);
+  }
+  .bg-global-5 {
+    background-color: var(--global-bg-5);
+  }
+  .bg-global-6 {
+    background-color: var(--global-bg-6);
+  }
+  .bg-global-7 {
+    background-color: var(--global-bg-7);
+  }
+  .bg-global-8 {
+    background-color: var(--global-bg-8);
+  }
+  .bg-global-9 {
+    background-color: var(--global-bg-9);
+  }
+  .bg-global-10 {
+    background-color: var(--global-bg-10);
+  }
+  .text-global-1 {
+    color: var(--global-text-1);
+  }
+  .text-global-2 {
+    color: var(--global-text-2);
+  }
+  .text-global-3 {
+    color: var(--global-text-3);
+  }
+
+  /* Header */
+  .bg-header-1 {
+    background-color: var(--header-bg-1);
+  }
+  .bg-header-2 {
+    background-color: var(--header-bg-2);
+  }
+}
+
+.dateRangePicker{
+  font-size: 16px !important;
+}
+
+.card_realtime{
+  @apply rounded-[5px] shadow-[0px_4px_4px_#ffffff3f] p-4 sm:p-5 lg:p-6 flex flex-col gap-1 sm:gap-1 lg:gap-1 justify-start items-center w-full
+}
+
+.card_realtime_tank{
+  @apply rounded-[5px] shadow-[0px_4px_4px_#ffffff3f] p-4 sm:p-2 flex flex-row gap-1 justify-center items-start w-full  
+}
+
+.card_realtime_mode{
+  @apply rounded-[5px] font-bold shadow-[0px_4px_4px_#ffffff3f] py-2 px-2 sm:px-4 lg:px-40 flex flex-row gap-2 sm:gap-3 lg:gap-2 justify-between items-center w-full
+}
+
+.card_realtime_text_title{
+  @apply text-xs sm:text-sm  font-inter font-bold leading-5 sm:leading-6 text-center
+}
+
+.card_realtime_text_title_HeaderMode{
+  @apply text-lg sm:text-xl lg:text-lg font-inter font-bold text-center
+}
+
+.card_realtime_text_value_Headerlayer{
+  @apply flex flex-row  w-[320px] h-[30px] justify-between
+}
+
+.card_realtime_text_value_HeaderMode{
+  @apply text-base lg:text-base font-inter py-1 px-4 text-center bg-white rounded-lg
+}
+
+.card_realtime_text_subtitle{
+  @apply text-[10px] sm:text-[12px] lg:text-[14px] pb-2 font-inter font-bold text-center
+}
+
+.card_realtime_value{
+  @apply text-xl lg:text-[16px] font-inter font-normal px-2 my-1 leading-6 sm:leading-8 lg:leading-[40px] text-center bg-white rounded-lg
+}
+
+.card_realtime_value_tank{
+  @apply w-[100px] text-2xl sm:text-3xl lg:text-[16px] pr-2 font-inter font-normal leading-8 sm:leading-4 lg:leading-[25px] text-end
+}
+
+.report-section{
+  @apply w-full h-[200px] flex flex-col pb-4  border-b-2 border-white
+}
+
+.report-title{
+  @apply w-full py-2 px-4 text-lg
+}
+
+.report-choose{
+  @apply  w-[100%] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3  xl:grid-cols-6 justify-end items-end  gap-2 text-base
+}
+
+.report-choose-label{
+  @apply text-global-text3
+
+}  
+
+.report-choose-select{
+  @apply w-[160px] h-[36px] rounded-md p-1
+}  
+
+.report-choose-on1{
+  @apply w-[250px] flex flex-col justify-end items-center text-global-text1 gap-3 py-4 px-1
+
+}
+
+.report-choose-on2{
+  @apply w-[250px] flex flex-col justify-end items-center text-global-text1 gap-3 py-4 px-1
+}
+
+.report-choose-on3{
+  @apply w-[250px] flex flex-col justify-end items-center text-global-text1 gap-3 py-4 px-1
+}
+
+.report-choose-on4{
+  @apply w-[250px] flex flex-col justify-end items-center text-global-text1 gap-3 py-4 px-1
+}
+
+.report-choose-on5{
+  @apply w-full flex flex-row justify-end items-center text-global-text1 gap-3 py-4 px-2
+}
+
+.report-choose-on6{
+  @apply w-full flex flex-row justify-end items-center text-global-text1 gap-3 py-4 px-2
+}
+
+.report-button{
+  @apply flex flex-row gap-4
+}
+
+.report-button-close-pdf{
+  @apply  w-7 h-7 text-center absolute right-5 top-[15px] bg-[#b91c1c] rounded-md shadow-[0px_1px_1px_#ffffff3f] transition-all duration-200 ease-in-out
+  hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-opacity-50
+}
+
+.report-button-pdf{
+  @apply p-2 text-center bg-[#414141] rounded-md shadow-[0px_1px_1px_#ffffff3f] transition-all duration-200 ease-in-out
+  hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-opacity-50
+}
+
+
+.report-button-csv{
+  @apply p-2 text-center bg-[#414141] rounded-md shadow-[0px_1px_1px_#ffffff3f] transition-all duration-200 ease-in-out
+  hover:scale-105 active:scale-95 focus:outline-none focus:ring-2 focus:ring-opacity-50
+}
+
+
